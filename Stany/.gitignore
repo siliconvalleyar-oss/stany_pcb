@@ -1,0 +1,60 @@
+# KiCad project .gitignore
+# See https://kicad.org/en/docs/gitignore.html
+
+# KiCad schematic files
+*.kicad_sch
+
+# KiCad PCB files
+*.kicad_pcb
+
+# KiCad project files
+*.kicad_pro
+
+# KiCad library references
+*.kicad_prl
+
+# KiCad terminal settings
+*.kicad_tty
+
+# KiCad symbol libraries
+*.kicad_sym
+
+# KiCad footprint libraries
+*.kicad_mod
+
+# Old library format
+*.lib
+
+# KiCad library folders
+.kicad_lib
+
+# Build directories and generated files
+.build/
+
+# Export directories
+.export/
+
+# PNG files generated from schematics
+*.png
+
+# PDF files
+*.pdf
+
+# History folder
+.history/
+
+# Lock files
+*.lck
+
+# Backup folders
+*~ *-backups/
+
+# User specific settings
+.user/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
